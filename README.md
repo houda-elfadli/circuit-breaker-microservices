@@ -129,3 +129,11 @@ curl -X POST http://localhost:8000/cb/reset
 - Always run `uvicorn` from **inside** the service folder (`cd order_service`)
 - Circuit breaker opens after **5 failures**, recovers after **30 seconds**
 - Payment service has a **20% random failure rate** by design (for CB demo)
+
+## Load Testing (Locust)
+
+- Tool: Locust
+- Users simulated: 100
+- Spawn rate: 10 users/sec
+- Result: system stable under load
+- No critical failures detected
