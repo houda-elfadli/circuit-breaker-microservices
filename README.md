@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Circuit Breaker Microservices
 
 Distributed system with 3 microservices communicating via gRPC, implementing Circuit Breaker + Vector Clock + FIFO ordering patterns.
@@ -137,3 +138,6 @@ curl -X POST http://localhost:8000/cb/reset
 - Spawn rate: 10 users/sec
 - Result: system stable under load
 - No critical failures detected
+=======
+# circuit-breaker-microservices
+>>>>>>> 3f7c9d3e4b091a85f38e2aeebfcb67b8dc536bbd
